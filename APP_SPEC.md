@@ -262,7 +262,7 @@ gpu = true
   Cosmos image credits appear below the action buttons, inside the same panel.
   Play/pause appears only when the selected MPRIS player supports the current
   action. Actions have keyboard and accessibility support; the card fades
-  after 30 seconds without pointer activity, even while hovered. Moving again or pressing Tab reveals it; media actions restart the deadline.
+  after 5 seconds without pointer activity, even while hovered. Moving again or pressing Tab reveals it; media actions restart the deadline.
 
 
 ---
