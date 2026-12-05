@@ -64,7 +64,7 @@ Window {
 
   // A passive parent handler observes the whole content tree, including buttons.
   // Keyboard access must also reveal the otherwise hover-only controls.
-  property int transportIdleMs: 30000
+  property int transportIdleMs: 5000
   function revealTransport() { trayBox.shown = true; fadeTimer.restart() }
   Shortcut {
     sequence: "Tab"

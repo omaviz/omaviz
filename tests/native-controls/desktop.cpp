@@ -26,7 +26,7 @@ int main(int argc,char **argv) {
  const auto bounds=close->mapRectToScene(close->boundingRect());
  if(bounds.right()>view.width() || bounds.bottom()>view.height()) return 7;
  puts("PASS: desktop actions fit at minimum size");
- if(root->property("transportIdleMs").toInt()!=30000) return 41;
+ if(root->property("transportIdleMs").toInt()!=5000) return 41;
  root->setProperty("transportIdleMs",300);
  QTest::mouseMove(&view,{100,20}); QTest::qWait(180);
  if(!tray->property("shown").toBool()) return 42;
@@ -39,9 +39,9 @@ int main(int argc,char **argv) {
  }
  QTest::mouseMove(&view,{120,25}); QTest::qWait(220);
  if(!tray->property("shown").toBool()) return 45;
- root->setProperty("transportIdleMs",30000);
+ root->setProperty("transportIdleMs",5000);
  QMetaObject::invokeMethod(root,"revealTransport");
- puts("PASS: mouse movement resets the 30-second idle deadline; stationary hover fades out and moving reveals it again");
+ puts("PASS: mouse movement resets the 5-second idle deadline; stationary hover fades out and moving reveals it again");
 
  auto credit=root->findChild<QQuickItem*>("visualizationCredit");
  auto actions=root->findChild<QQuickItem*>("transportActions");
